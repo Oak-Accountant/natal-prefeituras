@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>Natal nas Prefeituras</title>
+<title>Formatto: licitações nas Prefeituras</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -204,8 +204,8 @@ details.mais summary { cursor: pointer; font-size: 0.88rem; font-weight: 600; co
 <div class="casca">
   <header>
     <div class="marca"><div class="selo" aria-hidden="true">DC</div><div>Preparado por <b>Duarte Carvalho Consultoria</b> para <b>Formatto Design</b> · <span id="coleta">PNCP</span></div></div>
-    <h1>Natal nas Prefeituras: licitações de <em>decoração natalina</em> abertas em SP e no PR</h1>
-    <p class="sub">Decoração, cenografia, iluminação e eventos de Natal, com edital, termo de referência e itens de cada uma. A distância é contada a partir de Itapeva.</p>
+    <h1>Formatto: licitações de <em>decoração natalina, pequenas obras, marcenaria, pintura e serralheria</em> abertas em SP e no PR</h1>
+    <p class="sub">Decoração natalina, cenografia, pequenas obras e reformas, marcenaria, pintura e serralheria, com edital, termo de referência e itens de cada uma. A distância é contada a partir de Itapeva.</p>
     <div class="placar" id="placar"></div>
   </header>
 
@@ -268,7 +268,7 @@ details.mais summary { cursor: pointer; font-size: 0.88rem; font-weight: 600; co
       <div class="lista" id="lista"><div class="vazio">Carregando as licitações…</div></div>
       <div class="mapa" id="mapa" hidden>
         <div class="quadro" id="quadro">
-          <svg id="svg" role="img" aria-label="Mapa de São Paulo e do Paraná com as licitações de Natal por município"></svg>
+          <svg id="svg" role="img" aria-label="Mapa de São Paulo e do Paraná com as licitações da Formatto por município"></svg>
           <div class="zoom">
             <button type="button" data-z="estado">Estado</button>
             <button type="button" data-z="itapeva">Itapeva</button>
@@ -462,7 +462,7 @@ function desenharMapa(base) {
 }
 function textoInfo(i) {
   const l = porMun.get(i) || [];
-  if (!l.length) return `<h4>${esc(nomeMun(i))}</h4><p>Nenhuma licitação de Natal aberta com esses filtros.</p>`;
+  if (!l.length) return `<h4>${esc(nomeMun(i))}</h4><p>Nenhuma licitação aberta com esses filtros.</p>`;
   const soma = l.reduce((s, o) => s + (o.valor || 0), 0);
   return `<h4>${esc(nomeMun(i))}</h4><p><b>${l.length}</b> ${l.length === 1 ? "licitação" : "licitações"}</p><p>Valor somado: <b>${soma ? brl(soma) : "sigiloso"}</b></p><p>Distância: <b>≈ ${l[0].km} km</b></p><button type="button" class="ir" data-i="${i}">Ver na lista</button>`;
 }
